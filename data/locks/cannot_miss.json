@@ -407,7 +407,7 @@
   {
     "league": "nfl",
     "season": 2026,
-    "generated_at": "2026-12-05T21:16:22.994002+00:00",
+    "generated_at": "2026-12-06T08:50:33.673847+00:00",
     "status": "PASS",
     "policy": {
       "min_probability": 0.7,
@@ -449,6 +449,29 @@
     "candidate_counts": {
       "bovada": 0,
       "draftkings": 1
+    },
+    "reason": "No combination met every confidence, reliability, individual-price, and +250 parlay requirement."
+  },
+  {
+    "league": "cfb",
+    "season": 2026,
+    "generated_at": "2026-12-06T08:50:33.673847+00:00",
+    "status": "PASS",
+    "policy": {
+      "min_probability": 0.75,
+      "min_reliability": 0.72,
+      "min_legs": 3,
+      "max_legs": 7,
+      "preferred_odds": [
+        -700,
+        -175
+      ],
+      "minimum_parlay_odds": 250.0,
+      "preferred_max_odds": 350.0
+    },
+    "week": 15,
+    "candidate_counts": {
+      "draftkings": 0
     },
     "reason": "No combination met every confidence, reliability, individual-price, and +250 parlay requirement."
   },
