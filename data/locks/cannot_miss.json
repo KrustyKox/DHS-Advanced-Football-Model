@@ -2,7 +2,7 @@
   {
     "league": "cfb",
     "season": 2026,
-    "generated_at": "2026-12-14T15:36:37.723714+00:00",
+    "generated_at": "2026-12-15T14:39:41.376344+00:00",
     "status": "QUALIFIED",
     "policy": {
       "min_probability": 0.75,
@@ -41,11 +41,11 @@
         "team": "Washington",
         "side": "Home",
         "moneyline": -234.7,
-        "model_probability": 0.8613683692589186,
+        "model_probability": 0.8613683692589196,
         "market_probability": 0.6741199437231334,
-        "probability_edge": 0.18724842553578513,
+        "probability_edge": 0.18724842553578613,
         "reliability": 1.0,
-        "safety_score": 0.8492141705602426
+        "safety_score": 0.8492141705602432
       },
       {
         "game_id": "401874426",
@@ -54,12 +54,12 @@
         "home": "Oregon",
         "team": "Oregon",
         "side": "Home",
-        "moneyline": -184.8,
-        "model_probability": 0.8705292959037346,
-        "market_probability": 0.62784863056659,
-        "probability_edge": 0.2426806653371446,
+        "moneyline": -175.1,
+        "model_probability": 0.8705292959037337,
+        "market_probability": 0.6140843094620186,
+        "probability_edge": 0.2564449864417151,
         "reliability": 1.0,
-        "safety_score": 0.8422268055935148
+        "safety_score": 0.8387857253173715
       },
       {
         "game_id": "401874418",
@@ -69,18 +69,18 @@
         "team": "James Madison",
         "side": "Away",
         "moneyline": -183.2,
-        "model_probability": 0.7872998735846255,
+        "model_probability": 0.7872998735846265,
         "market_probability": 0.6253254588175525,
-        "probability_edge": 0.16197441476707297,
+        "probability_edge": 0.16197441476707397,
         "reliability": 1.0,
-        "safety_score": 0.7999813014967009
+        "safety_score": 0.7999813014967014
       }
     ],
     "leg_count": 4,
-    "parlay_odds": 298.9,
-    "model_combined_probability": 0.5240790868980881,
-    "sportsbook_implied_probability": 0.25068939583855604,
-    "probability_edge": 0.2733896910595321,
+    "parlay_odds": 306.6,
+    "model_combined_probability": 0.5240790868980889,
+    "sportsbook_implied_probability": 0.24594195769798327,
+    "probability_edge": 0.27813712920010564,
     "leg_results": [
       "PENDING",
       "PENDING",
@@ -577,6 +577,30 @@
       "preferred_odds": [
         -700,
         -175
+      ],
+      "minimum_parlay_odds": 250.0,
+      "preferred_max_odds": 350.0
+    },
+    "week": 15,
+    "candidate_counts": {
+      "bovada": 0,
+      "draftkings": 0
+    },
+    "reason": "No combination met every confidence, reliability, individual-price, and +250 parlay requirement."
+  },
+  {
+    "league": "nfl",
+    "season": 2026,
+    "generated_at": "2026-12-15T14:39:41.376344+00:00",
+    "status": "PASS",
+    "policy": {
+      "min_probability": 0.7,
+      "min_reliability": 0.64,
+      "min_legs": 3,
+      "max_legs": 6,
+      "preferred_odds": [
+        -500,
+        -150
       ],
       "minimum_parlay_odds": 250.0,
       "preferred_max_odds": 350.0
