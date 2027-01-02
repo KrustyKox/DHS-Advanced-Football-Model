@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-01T20:51:19.747017+00:00",
+  "generated_at": "2027-01-02T07:42:25.301797+00:00",
   "league": "cfb",
   "season": 2026,
   "validation": {
     "games": 920,
     "margin_mae": 13.413351840412078,
-    "total_mae": 12.717788381659387,
+    "total_mae": 12.717788381659389,
     "winner_accuracy": 0.7347826086956522,
     "brier_score": 0.17640576599225705,
     "log_loss": 0.5237524461144005,
@@ -18,250 +18,6 @@
   "feature_count": 41,
   "current_season_weight": 4.0,
   "games": [
-    {
-      "game_id": "401874342",
-      "league": "cfb",
-      "season": 2026,
-      "week": 1,
-      "kickoff": "2027-01-01T21:00:00+00:00",
-      "home": "Georgia",
-      "away": "BYU",
-      "projected_home": 34.7,
-      "projected_away": 20.8,
-      "projected_margin_home": 13.9,
-      "projected_total": 55.5,
-      "home_win_probability": 0.7828660616580557,
-      "predicted_winner": "Georgia",
-      "winner_confidence": 0.7828660616580557,
-      "data_reliability": 1.0,
-      "margin_uncertainty": 17.041640773709503,
-      "total_uncertainty": 15.801849042090804,
-      "current_season_games_min": 13,
-      "sportsbooks": [
-        {
-          "sportsbook": "bovada",
-          "home_spread": -18.5,
-          "home_moneyline": -1204.8,
-          "away_moneyline": 750.0,
-          "total": 48.5,
-          "evaluations": [
-            {
-              "market": "Moneyline",
-              "side": "Away",
-              "line": null,
-              "odds": 750.0,
-              "model_probability": 0.21713393834194428,
-              "market_probability": 0.11301274944567627,
-              "edge": 0.10412118889626801,
-              "qualified": false,
-              "gate_reasons": [
-                "probability below threshold"
-              ]
-            },
-            {
-              "market": "Spread",
-              "side": "Away",
-              "line": 18.5,
-              "odds": -112.0,
-              "model_probability": 0.6063918158163468,
-              "market_probability": 0.5,
-              "edge": 0.10639181581634682,
-              "raw_point_edge": 4.6,
-              "qualified": false,
-              "gate_reasons": [
-                "probability below threshold"
-              ]
-            },
-            {
-              "market": "Total",
-              "side": "Over",
-              "line": 48.5,
-              "odds": -110.0,
-              "model_probability": 0.6711121175218576,
-              "market_probability": 0.5,
-              "edge": 0.17111211752185762,
-              "raw_point_edge": 7.0,
-              "qualified": false,
-              "gate_reasons": [
-                "probability below threshold"
-              ]
-            }
-          ]
-        },
-        {
-          "sportsbook": "draftkings",
-          "home_spread": -18.5,
-          "home_moneyline": -1204.8,
-          "away_moneyline": 750.0,
-          "total": 48.5,
-          "evaluations": [
-            {
-              "market": "Moneyline",
-              "side": "Away",
-              "line": null,
-              "odds": 750.0,
-              "model_probability": 0.21713393834194428,
-              "market_probability": 0.11301274944567627,
-              "edge": 0.10412118889626801,
-              "qualified": false,
-              "gate_reasons": [
-                "probability below threshold"
-              ]
-            },
-            {
-              "market": "Spread",
-              "side": "Away",
-              "line": 18.5,
-              "odds": -108.0,
-              "model_probability": 0.6063918158163468,
-              "market_probability": 0.5,
-              "edge": 0.10639181581634682,
-              "raw_point_edge": 4.6,
-              "qualified": false,
-              "gate_reasons": [
-                "probability below threshold"
-              ]
-            },
-            {
-              "market": "Total",
-              "side": "Over",
-              "line": 48.5,
-              "odds": -112.0,
-              "model_probability": 0.6711121175218576,
-              "market_probability": 0.5,
-              "edge": 0.17111211752185762,
-              "raw_point_edge": 7.0,
-              "qualified": false,
-              "gate_reasons": [
-                "probability below threshold"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "game_id": "401874321",
-      "league": "cfb",
-      "season": 2026,
-      "week": 1,
-      "kickoff": "2027-01-02T01:00:00+00:00",
-      "home": "Wake Forest",
-      "away": "Texas",
-      "projected_home": 26.3,
-      "projected_away": 26.1,
-      "projected_margin_home": 0.2,
-      "projected_total": 52.5,
-      "home_win_probability": 0.5044185589753646,
-      "predicted_winner": "Wake Forest",
-      "winner_confidence": 0.5044185589753646,
-      "data_reliability": 1.0,
-      "margin_uncertainty": 17.041640773709503,
-      "total_uncertainty": 15.801849042090804,
-      "current_season_games_min": 13,
-      "sportsbooks": [
-        {
-          "sportsbook": "bovada",
-          "home_spread": 3.5,
-          "home_moneyline": 145.0,
-          "away_moneyline": -170.1,
-          "total": 50.5,
-          "evaluations": [
-            {
-              "market": "Moneyline",
-              "side": "Home",
-              "line": null,
-              "odds": 145.0,
-              "model_probability": 0.5044185589753646,
-              "market_probability": 0.39324738478113697,
-              "edge": 0.11117117419422762,
-              "qualified": false,
-              "gate_reasons": [
-                "probability below threshold"
-              ]
-            },
-            {
-              "market": "Spread",
-              "side": "Home",
-              "line": 3.5,
-              "odds": -114.9,
-              "model_probability": 0.5859407329618582,
-              "market_probability": 0.5,
-              "edge": 0.08594073296185822,
-              "raw_point_edge": 3.7,
-              "qualified": false,
-              "gate_reasons": [
-                "probability below threshold"
-              ]
-            },
-            {
-              "market": "Total",
-              "side": "Over",
-              "line": 50.5,
-              "odds": -108.0,
-              "model_probability": 0.5503586261273616,
-              "market_probability": 0.5,
-              "edge": 0.05035862612736164,
-              "raw_point_edge": 2.0,
-              "qualified": false,
-              "gate_reasons": [
-                "probability below threshold"
-              ]
-            }
-          ]
-        },
-        {
-          "sportsbook": "draftkings",
-          "home_spread": 3.5,
-          "home_moneyline": 142.0,
-          "away_moneyline": -170.1,
-          "total": 49.5,
-          "evaluations": [
-            {
-              "market": "Moneyline",
-              "side": "Home",
-              "line": null,
-              "odds": 142.0,
-              "model_probability": 0.5044185589753646,
-              "market_probability": 0.39619093440040376,
-              "edge": 0.10822762457496082,
-              "qualified": false,
-              "gate_reasons": [
-                "probability below threshold"
-              ]
-            },
-            {
-              "market": "Spread",
-              "side": "Home",
-              "line": 3.5,
-              "odds": -114.9,
-              "model_probability": 0.5859407329618582,
-              "market_probability": 0.5,
-              "edge": 0.08594073296185822,
-              "raw_point_edge": 3.7,
-              "qualified": false,
-              "gate_reasons": [
-                "probability below threshold"
-              ]
-            },
-            {
-              "market": "Total",
-              "side": "Over",
-              "line": 49.5,
-              "odds": -114.9,
-              "model_probability": 0.5752871331114415,
-              "market_probability": 0.5,
-              "edge": 0.07528713311144153,
-              "raw_point_edge": 3.0,
-              "qualified": false,
-              "gate_reasons": [
-                "probability below threshold"
-              ]
-            }
-          ]
-        }
-      ]
-    },
     {
       "game_id": "401874432",
       "league": "cfb",
@@ -278,7 +34,7 @@
       "predicted_winner": "Wisconsin",
       "winner_confidence": 0.5146780301707486,
       "data_reliability": 1.0,
-      "margin_uncertainty": 17.041640773709503,
+      "margin_uncertainty": 17.041640773709506,
       "total_uncertainty": 15.801849042090804,
       "current_season_games_min": 12,
       "sportsbooks": [
@@ -287,7 +43,7 @@
           "home_spread": 1.5,
           "home_moneyline": 102.0,
           "away_moneyline": -122.0,
-          "total": 38.0,
+          "total": 38.5,
           "evaluations": [
             {
               "market": "Moneyline",
@@ -319,12 +75,12 @@
             {
               "market": "Total",
               "side": "Over",
-              "line": 38.0,
-              "odds": -110.0,
-              "model_probability": 0.7176525193219506,
+              "line": 38.5,
+              "odds": -108.0,
+              "model_probability": 0.7068618718015947,
               "market_probability": 0.5,
-              "edge": 0.21765251932195062,
-              "raw_point_edge": 9.100000000000001,
+              "edge": 0.20686187180159465,
+              "raw_point_edge": 8.600000000000001,
               "qualified": true,
               "gate_reasons": []
             }
@@ -333,20 +89,21 @@
         {
           "sportsbook": "draftkings",
           "home_spread": 1.5,
-          "home_moneyline": 110.0,
-          "away_moneyline": -130.0,
-          "total": 37.5,
+          "home_moneyline": -105.0,
+          "away_moneyline": -114.9,
+          "total": 38.5,
           "evaluations": [
             {
               "market": "Moneyline",
               "side": "Home",
               "line": null,
-              "odds": 110.0,
+              "odds": -105.0,
               "model_probability": 0.5146780301707486,
-              "market_probability": 0.4572564612326044,
-              "edge": 0.05742156893814426,
+              "market_probability": 0.4892668965068627,
+              "edge": 0.02541113366388592,
               "qualified": false,
               "gate_reasons": [
+                "market edge below threshold",
                 "probability below threshold"
               ]
             },
@@ -354,7 +111,7 @@
               "market": "Spread",
               "side": "Home",
               "line": 1.5,
-              "odds": -105.0,
+              "odds": -118.1,
               "model_probability": 0.5490365533129755,
               "market_probability": 0.5,
               "edge": 0.04903655331297552,
@@ -367,12 +124,12 @@
             {
               "market": "Total",
               "side": "Over",
-              "line": 37.5,
-              "odds": -114.9,
-              "model_probability": 0.7282483366157014,
+              "line": 38.5,
+              "odds": -105.0,
+              "model_probability": 0.7068618718015947,
               "market_probability": 0.5,
-              "edge": 0.22824833661570143,
-              "raw_point_edge": 9.600000000000001,
+              "edge": 0.20686187180159465,
+              "raw_point_edge": 8.600000000000001,
               "qualified": true,
               "gate_reasons": []
             }
@@ -396,25 +153,25 @@
       "predicted_winner": "Memphis",
       "winner_confidence": 0.5075536048083173,
       "data_reliability": 1.0,
-      "margin_uncertainty": 17.041640773709503,
+      "margin_uncertainty": 17.041640773709506,
       "total_uncertainty": 15.801849042090804,
       "current_season_games_min": 12,
       "sportsbooks": [
         {
           "sportsbook": "draftkings",
-          "home_spread": 11.5,
-          "home_moneyline": 340.0,
-          "away_moneyline": -440.5,
+          "home_spread": 13.5,
+          "home_moneyline": 380.0,
+          "away_moneyline": -500.0,
           "total": 54.5,
           "evaluations": [
             {
               "market": "Moneyline",
               "side": "Home",
               "line": null,
-              "odds": 340.0,
+              "odds": 380.0,
               "model_probability": 0.4924463951916827,
-              "market_probability": 0.21805785290676566,
-              "edge": 0.27438854228491705,
+              "market_probability": 0.19999999999999998,
+              "edge": 0.2924463951916827,
               "qualified": false,
               "gate_reasons": [
                 "probability below threshold"
@@ -423,14 +180,16 @@
             {
               "market": "Spread",
               "side": "Home",
-              "line": 11.5,
-              "odds": -112.0,
-              "model_probability": 0.7444782451497876,
+              "line": 13.5,
+              "odds": -105.0,
+              "model_probability": 0.7807040814525162,
               "market_probability": 0.5,
-              "edge": 0.24447824514978755,
-              "raw_point_edge": 11.2,
-              "qualified": true,
-              "gate_reasons": []
+              "edge": 0.28070408145251624,
+              "raw_point_edge": 13.2,
+              "qualified": false,
+              "gate_reasons": [
+                "spread edge requires review"
+              ]
             },
             {
               "market": "Total",
@@ -451,19 +210,19 @@
         },
         {
           "sportsbook": "bovada",
-          "home_spread": 11.5,
-          "home_moneyline": 350.0,
-          "away_moneyline": -450.5,
-          "total": 55.0,
+          "home_spread": 14.0,
+          "home_moneyline": 385.0,
+          "away_moneyline": -510.2,
+          "total": 54.5,
           "evaluations": [
             {
               "market": "Moneyline",
               "side": "Home",
               "line": null,
-              "odds": 350.0,
+              "odds": 385.0,
               "model_probability": 0.4924463951916827,
-              "market_probability": 0.2135583357579284,
-              "edge": 0.2788880594337543,
+              "market_probability": 0.1978169463832436,
+              "edge": 0.2946294488084391,
               "qualified": false,
               "gate_reasons": [
                 "probability below threshold"
@@ -472,24 +231,26 @@
             {
               "market": "Spread",
               "side": "Home",
-              "line": 11.5,
-              "odds": -110.0,
-              "model_probability": 0.7444782451497876,
+              "line": 14.0,
+              "odds": -114.9,
+              "model_probability": 0.7892764474787104,
               "market_probability": 0.5,
-              "edge": 0.24447824514978755,
-              "raw_point_edge": 11.2,
-              "qualified": true,
-              "gate_reasons": []
+              "edge": 0.2892764474787104,
+              "raw_point_edge": 13.7,
+              "qualified": false,
+              "gate_reasons": [
+                "spread edge requires review"
+              ]
             },
             {
               "market": "Total",
               "side": "Under",
-              "line": 55.0,
-              "odds": -112.0,
-              "model_probability": 0.5227096225078619,
+              "line": 54.5,
+              "odds": -108.0,
+              "model_probability": 0.5100975443619813,
               "market_probability": 0.5,
-              "edge": 0.022709622507861904,
-              "raw_point_edge": 0.8999999999999986,
+              "edge": 0.010097544361981292,
+              "raw_point_edge": 0.3999999999999986,
               "qualified": false,
               "gate_reasons": [
                 "market edge below threshold",
@@ -516,25 +277,75 @@
       "predicted_winner": "Ohio",
       "winner_confidence": 0.5779746551607385,
       "data_reliability": 1.0,
-      "margin_uncertainty": 17.041640773709503,
+      "margin_uncertainty": 17.041640773709506,
       "total_uncertainty": 15.801849042090804,
       "current_season_games_min": 12,
       "sportsbooks": [
         {
           "sportsbook": "bovada",
           "home_spread": -10.0,
+          "home_moneyline": -400.0,
+          "away_moneyline": 310.0,
+          "total": 44.0,
+          "evaluations": [
+            {
+              "market": "Moneyline",
+              "side": "Away",
+              "line": null,
+              "odds": 310.0,
+              "model_probability": 0.5779746551607385,
+              "market_probability": 0.2336448598130841,
+              "edge": 0.3443297953476544,
+              "qualified": false,
+              "gate_reasons": [
+                "probability below threshold"
+              ]
+            },
+            {
+              "market": "Spread",
+              "side": "Away",
+              "line": 10.0,
+              "odds": -114.9,
+              "model_probability": 0.7841568365284161,
+              "market_probability": 0.5,
+              "edge": 0.28415683652841606,
+              "raw_point_edge": 13.4,
+              "qualified": false,
+              "gate_reasons": [
+                "spread edge requires review"
+              ]
+            },
+            {
+              "market": "Total",
+              "side": "Over",
+              "line": 44.0,
+              "odds": -108.0,
+              "model_probability": 0.6824739272428371,
+              "market_probability": 0.5,
+              "edge": 0.18247392724283706,
+              "raw_point_edge": 7.5,
+              "qualified": false,
+              "gate_reasons": [
+                "probability below threshold"
+              ]
+            }
+          ]
+        },
+        {
+          "sportsbook": "draftkings",
+          "home_spread": -10.0,
           "home_moneyline": -409.8,
-          "away_moneyline": 315.0,
+          "away_moneyline": 320.0,
           "total": 43.5,
           "evaluations": [
             {
               "market": "Moneyline",
               "side": "Away",
               "line": null,
-              "odds": 315.0,
+              "odds": 320.0,
               "model_probability": 0.5779746551607385,
-              "market_probability": 0.23062968508959633,
-              "edge": 0.3473449700711422,
+              "market_probability": 0.22851149281027003,
+              "edge": 0.3494631623504685,
               "qualified": false,
               "gate_reasons": [
                 "probability below threshold"
@@ -558,61 +369,11 @@
               "market": "Total",
               "side": "Over",
               "line": 43.5,
-              "odds": -114.9,
+              "odds": -112.0,
               "model_probability": 0.6936663929155741,
               "market_probability": 0.5,
               "edge": 0.19366639291557408,
               "raw_point_edge": 8.0,
-              "qualified": false,
-              "gate_reasons": [
-                "probability below threshold"
-              ]
-            }
-          ]
-        },
-        {
-          "sportsbook": "draftkings",
-          "home_spread": -10.0,
-          "home_moneyline": -395.3,
-          "away_moneyline": 310.0,
-          "total": 44.5,
-          "evaluations": [
-            {
-              "market": "Moneyline",
-              "side": "Away",
-              "line": null,
-              "odds": 310.0,
-              "model_probability": 0.5779746551607385,
-              "market_probability": 0.23407040542903454,
-              "edge": 0.34390424973170397,
-              "qualified": false,
-              "gate_reasons": [
-                "probability below threshold"
-              ]
-            },
-            {
-              "market": "Spread",
-              "side": "Away",
-              "line": 10.0,
-              "odds": -110.0,
-              "model_probability": 0.7841568365284161,
-              "market_probability": 0.5,
-              "edge": 0.28415683652841606,
-              "raw_point_edge": 13.4,
-              "qualified": false,
-              "gate_reasons": [
-                "spread edge requires review"
-              ]
-            },
-            {
-              "market": "Total",
-              "side": "Over",
-              "line": 44.5,
-              "odds": -102.0,
-              "model_probability": 0.6711121175218576,
-              "market_probability": 0.5,
-              "edge": 0.17111211752185762,
-              "raw_point_edge": 7.0,
               "qualified": false,
               "gate_reasons": [
                 "probability below threshold"
@@ -638,25 +399,25 @@
       "predicted_winner": "LSU",
       "winner_confidence": 0.5965170369813484,
       "data_reliability": 1.0,
-      "margin_uncertainty": 17.041640773709503,
+      "margin_uncertainty": 17.041640773709506,
       "total_uncertainty": 15.801849042090804,
       "current_season_games_min": 12,
       "sportsbooks": [
         {
           "sportsbook": "draftkings",
-          "home_spread": -7.0,
-          "home_moneyline": -277.8,
-          "away_moneyline": 225.0,
-          "total": 52.5,
+          "home_spread": -6.5,
+          "home_moneyline": -257.7,
+          "away_moneyline": 210.0,
+          "total": 53.5,
           "evaluations": [
             {
               "market": "Moneyline",
               "side": "Away",
               "line": null,
-              "odds": 225.0,
+              "odds": 210.0,
               "model_probability": 0.4034829630186516,
-              "market_probability": 0.295006442041151,
-              "edge": 0.1084765209775006,
+              "market_probability": 0.3092765677823219,
+              "edge": 0.09420639523632973,
               "qualified": false,
               "gate_reasons": [
                 "probability below threshold"
@@ -665,12 +426,12 @@
             {
               "market": "Spread",
               "side": "Away",
-              "line": 7.0,
-              "odds": -114.9,
-              "model_probability": 0.5652538584417713,
+              "line": 6.5,
+              "odds": -108.0,
+              "model_probability": 0.5536796454504744,
               "market_probability": 0.5,
-              "edge": 0.06525385844177134,
-              "raw_point_edge": 2.8,
+              "edge": 0.053679645450474434,
+              "raw_point_edge": 2.3,
               "qualified": false,
               "gate_reasons": [
                 "probability below threshold"
@@ -679,12 +440,12 @@
             {
               "market": "Total",
               "side": "Under",
-              "line": 52.5,
-              "odds": -105.0,
-              "model_probability": 0.5352989938571936,
+              "line": 53.5,
+              "odds": -114.9,
+              "model_probability": 0.5603595870524105,
               "market_probability": 0.5,
-              "edge": 0.035298993857193595,
-              "raw_point_edge": 1.3999999999999986,
+              "edge": 0.06035958705241051,
+              "raw_point_edge": 2.3999999999999986,
               "qualified": false,
               "gate_reasons": [
                 "probability below threshold"
@@ -694,19 +455,19 @@
         },
         {
           "sportsbook": "bovada",
-          "home_spread": -7.0,
-          "home_moneyline": -270.3,
-          "away_moneyline": 220.0,
+          "home_spread": -6.5,
+          "home_moneyline": -259.7,
+          "away_moneyline": 215.0,
           "total": 53.0,
           "evaluations": [
             {
               "market": "Moneyline",
               "side": "Away",
               "line": null,
-              "odds": 220.0,
+              "odds": 215.0,
               "model_probability": 0.4034829630186516,
-              "market_probability": 0.29977494616517986,
-              "edge": 0.10370801685347175,
+              "market_probability": 0.3054115669218131,
+              "edge": 0.09807139609683851,
               "qualified": false,
               "gate_reasons": [
                 "probability below threshold"
@@ -715,12 +476,12 @@
             {
               "market": "Spread",
               "side": "Away",
-              "line": 7.0,
-              "odds": -112.0,
-              "model_probability": 0.5652538584417713,
+              "line": 6.5,
+              "odds": -105.0,
+              "model_probability": 0.5536796454504744,
               "market_probability": 0.5,
-              "edge": 0.06525385844177134,
-              "raw_point_edge": 2.8,
+              "edge": 0.053679645450474434,
+              "raw_point_edge": 2.3,
               "qualified": false,
               "gate_reasons": [
                 "probability below threshold"
@@ -730,7 +491,7 @@
               "market": "Total",
               "side": "Under",
               "line": 53.0,
-              "odds": -112.0,
+              "odds": -110.0,
               "model_probability": 0.5478531247538722,
               "market_probability": 0.5,
               "edge": 0.047853124753872156,
